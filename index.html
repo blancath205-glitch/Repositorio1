@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Página web de ejemplo creada para GitHub Pages">
+    <title>Mi Página Web</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            color: #333;
+        }
+
+        header {
+            background: #4f46e5;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            min-height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: #666;
+            max-width: 600px;
+            margin-bottom: 30px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #4f46e5;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 10px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #3730a3;
+            transform: translateY(-2px);
+        }
+
+        .card {
+            background: white;
+            max-width: 700px;
+            margin: 0 auto 50px;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            text-align: center;
+        }
+
+        .card h2 {
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero p {
+                font-size: 17px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Mi Página Web</h2>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#sobre-mi">Sobre mí</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="inicio">
+            <h1>¡Hola! 👋</h1>
+
+            <p>
+                Bienvenido a mi primera página web publicada con
+                GitHub Pages.
+            </p>
+
+            <a href="#sobre-mi" class="button">
+                Conocer más
+            </a>
+        </section>
+
+        <section class="card" id="sobre-mi">
+            <h2>Sobre esta página</h2>
+
+            <p>
+                Esta es una página HTML sencilla creada desde cero.
+                Puedes modificar los textos, colores, imágenes y
+                secciones para convertirla en tu propio sitio web.
+            </p>
+        </section>
+
+        <section class="card" id="contacto">
+            <h2>Contacto</h2>
+
+            <p>
+                Puedes colocar aquí tu correo, redes sociales,
+                portafolio o cualquier otra información.
+            </p>
+
+            <br>
+
+            <a href="mailto:correo@ejemplo.com" class="button">
+                Enviarme un correo
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Mi Página Web</p>
+    </footer>
+
+</body>
+</html>
